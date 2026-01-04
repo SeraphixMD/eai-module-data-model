@@ -1090,8 +1090,8 @@ public class DataModelGUIManager extends BaseJAXBGUIManager<DataModelConfigurati
 			display.getStyleClass().add("interface");
 			display.getStyleClass().add("interfaceContainer");
 			
-			// initial resize won't work?
-			display.setPrefWidth(100);
+			// set minimum width but allow tree to grow based on content (for larger fonts)
+			display.setMinWidth(100);
 			
 			display.minWidthProperty().unbind();
 			display.minWidthProperty().bind(name.widthProperty());
